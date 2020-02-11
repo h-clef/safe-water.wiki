@@ -1,6 +1,4 @@
-# Background
-
-## Water Contamination
+# Water Contamination
 
 Flint, Michigan dominated news cycles in early 2016, when it was [declared](https://www.whitehouse.gov/the-press-office/2016/01/16/president-obama-signs-michigan-emergency-declaration) to be in a state of emergency due to the city's lead-contaminated drinking water. Early childhood exposure to lead is known to have [irreversible negative side-effects](http://www.nytimes.com/2016/02/09/upshot/what-the-science-says-about-long-term-damage-from-lead.html). Water is a [significant contributor](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4961898/) to toxic lead exposure. People around the world were stunned at how this could happen in a nation as prosperous as the United States.
 
@@ -12,7 +10,7 @@ In addition to known and regulated contaminants, there are various so-called "em
 
 For a more detailed overview of drinking water contamination, you can read [this EPA report](https://www.epa.gov/sites/production/files/2015-10/documents/ace3_drinking_water.pdf).
 
-## Regulatory Oversight
+# Regulatory Oversight
 
 Safe drinking water is regulated federally by the Environmental Protection Agency (EPA), a federal agency devoted to the protection of the environment established in 1970. The EPA's regulatory authority over the safety of public drinking water is granted by [Safe Drinking Water Act](https://en.wikipedia.org/wiki/Safe_Drinking_Water_Act) (SDWA) of 1974. (The cleanliness of public water more generally, including stormwater and navagable waters, is also regulated by the [Clean Water Act](https://en.wikipedia.org/wiki/Clean_Water_Act) of 1972.)
 
@@ -21,13 +19,13 @@ An amendment to the SDWA in 1996 established the [Unregulated Contaminant Monito
 * [UCMR 4](https://www.epa.gov/dwucmr/fourth-unregulated-contaminant-monitoring-rule) (2018-2020)
 * [UCMR 3](https://www.epa.gov/dwucmr/third-unregulated-contaminant-monitoring-rule) (2013-2015)
 
-### Recent Developments
+## Recent Developments
 
 We share news stories, including on regulatory developments, in our Slack channel.
 
 You can see the latest news in EPA rulemaking and proposed rulemaking related to the SDWA [at FederalRegister.gov](https://www.federalregister.gov/documents/search?conditions%5Bpublication_date%5D%5Bgte%5D=04%2F19%2F2019&conditions%5Bterm%5D=%22safe+drinking+water+act%22).
 
-## Safe Drinking Water Information System (SDWIS)
+# Safe Drinking Water Information System (SDWIS)
 
 SDWIS is our primary source of data for drinking water violations. It contains data on states, territories, and tribal nations (herein collectively referred to as states)
 
@@ -47,7 +45,7 @@ SDWIS [contains](https://www.epa.gov/enviro/sdwis-model) the following tables:
 - __VIOLATION\_ENF\_ACTION__: Association between a violation and an enforcement action. 
 
 
-### SDWIS Data Issues
+## SDWIS Data Issues
 
 The EPA notes that its data is inaccurate. "EPA is aware of inaccuracies and underreporting of some data in the Safe Drinking Water Information System. We are working with the states to improve the quality of the data."
 
