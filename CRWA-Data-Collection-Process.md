@@ -1,5 +1,3 @@
-# CWRA Data Collection Process
-
 The CRWA collects lots of different types of data related to the Charles River. The main data collection process that the CRWA engages in is the Volunteer Monthly Monitoring Program ("VMM program"), which is used to collect nutrient and e. coli samples.
 
 During the summer, CRWA workers also collect other relevant samples:
@@ -11,7 +9,7 @@ The CRWA collects data for various purposes, including but not limited to report
 
 The CRWA does not currently have a data dictionary for all of this.
 
-### Volunteer Monthly Monitoring Program ("VMM program")
+## Volunteer Monthly Monitoring Program ("VMM program")
 
 This program is for collecting e. coli and nutrient samples. It is the main focus of CRWA's data collection efforts.
 
@@ -21,6 +19,6 @@ This program is for collecting e. coli and nutrient samples. It is the main focu
 4. This data is tested and then merged into their Access database (not entirely sure of the process yet).
 5. Handwritten field notes also need to be manually entered into the database.
 
-### EPA WQX
+## EPA WQX
 
 The data eventually needs to be put into a proper format for the EPA's Water Quality Database (WQX). See [here](water-quality-database.md) for more information on what that is and how to submit data to it. (Note that there are multiple ways to submit data to the EPA's Water Quality Database; CRWA uses the Excel template option. Another option is to submit through a RESTful API.)
