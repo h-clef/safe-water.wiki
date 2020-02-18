@@ -1,11 +1,9 @@
 * [Home](./Home)
-* [Background]
-  * [Water Quality in the US](./Water-Quality-US)
-  * [The Charles River](./Charles-River)
-* [EPA Water Quality Database](./EPA-Database)
-* [Charles River Watershed Association]
-  * [Data Collection Process](./Data-Collection)
+* [Water Quality in the US](./Water-Quality-in-the-US)
+* [The Charles River](./The-Charles-River)
+* [CRWA Data Collection Process](./CRWA-and-Data-Collection)
+* [EPA Water Quality Database](./EPA-Water-Quality-Database)
 * [Contributing](./Contributing)
-  * [Getting Started](./Getting-Started)
-* [Glossary/FAQs](./Glossary)
+* [Getting Started](./Getting-Started)
+* [Glossary/FAQs](./Glossary-and-FAQs)
 * [Additional Links](./Additional-Links)
