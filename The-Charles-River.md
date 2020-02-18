@@ -1,5 +1,3 @@
-# The Charles River and CRWA
-
 ![Map of the Charles River. Source: EPA.gov](https://www.epa.gov/sites/production/files/styles/large/public/2015-04/cr-watershed-map.jpg)
 
 [Via the EPA:](https://www.epa.gov/charlesriver/about-charles-river#HistoricalTimeline)
