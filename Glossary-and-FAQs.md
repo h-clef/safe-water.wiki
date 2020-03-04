@@ -1,3 +1,19 @@
+## Benthic macroinvertibrates (BMIs)
+Small aquatic animals and aquatic larval stages of insects that are large enough to see without a microscope. They are typically found at the bottom of rivers, and other bodies of water. Benthic means "bottom dwelling." They are fairly easy to collect and/or observe and therefore are a convenient way to assess the biological healthfulness of a river.
+([EPA](https://www.epa.gov/national-aquatic-resource-surveys/indicators-benthic-macroinvertebrates))
+
+## Charles River Watershed Association (CRWA)
+Code for Boston's Water team is partnering with CRWA. CRWA advocates for protecting the Charles River, and our team is assisting them with their mission.
+([CRWA](https://www.crwa.org/about.html))
+
+## Cyanobacteria (blue-green algae)
+It is normal for Cyanobacteria to be in water. A Cyanobacteria bloom is when cyanobacteria multiplies very quickly, typically due to fertilizer runoff or septic tank overflows. Cyanobacteria blooms prevent other life in the river from getting oxygen or sunlight. Cyanobacteria blooms also create toxins, referred to as cyanotoxins.
+([CDC](https://www.cdc.gov/habs/pdf/cyanobacteria_faq.pdf))
+
+## E-coli
+A common bacteria found in the stomachs of animals (including humans). Detection of e-coli in freshwater usually indicates contamination by fecal matter from a warm blooded animal.
+([USGS](https://www.usgs.gov/special-topic/water-science-school/science/bacteria-and-e-coli-water?qt-science_center_objects=0#qt-science_center_objects))
+
 ## Emerging contaminant
 An water contaminant that has not been widely researched and is not currently regulated, either because it is relatively new to the water supply or because it was otherwise not previously detected in large amounts. (Also known as a __contaminant of emerging concern__.) ([EPA](https://www.epa.gov/wqc/contaminants-emerging-concern-including-pharmaceuticals-and-personal-care-products))
 
@@ -29,4 +45,3 @@ A rule established in a 1996 amendment to the SDWA that requires the EPA to crea
 
 ## Violation
 An instance where a contaminant in a water sample exceeds maximum contaminant levels established by the EPA.
-
